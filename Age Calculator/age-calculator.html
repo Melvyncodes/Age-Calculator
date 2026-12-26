@@ -1,20 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AGE CALCULATOR</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="container">
-    <h1>Age Calculator</h1>
-    <div class="form">
-      <label for="birthday">Enter your Date of Birth</label>
-      <input type="date" id="birthday" name="birthday"> 
-      <button>Calculate Age</button>
-      <p id="result">You are 18 years old</p>
-    </div>
-  </div>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Age calculator</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><main><small>Calendar · 01</small><h1>Age calculator</h1>
+<div><form><label>Date of birth<input type="date" name="birth" required min="0001-01-01"></label>
+<label>Calculate as of<input type="date" name="until" required min="0001-01-01"></label><button>Calculate age</button><button type="reset">Reset</button></form>
+<section><small>Completed years</small><output aria-live="polite"></output></section></div></main>
+<script src="index.js"></script>
+</body></html>
